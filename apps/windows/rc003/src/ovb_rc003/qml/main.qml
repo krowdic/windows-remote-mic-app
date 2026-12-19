@@ -12,7 +12,7 @@ ApplicationWindow {
     minimumWidth: 640
     minimumHeight: 480
     visible: true
-    readonly property string preferredWindowsUiFont: "Microsoft YaHei UI"
+    readonly property string preferredWindowsUiFont: "Microsoft JhengHei UI"
     readonly property bool preferredWindowsUiFontAvailable:
         Qt.platform.os === "windows"
         && Qt.fontFamilies().indexOf(preferredWindowsUiFont) >= 0

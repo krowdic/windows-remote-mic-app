@@ -10182,6 +10182,8 @@ def run_settings_window(
     QQuickStyle.setStyle("FluentWinUI3")
 
     app = QGuiApplication.instance() or QGuiApplication(sys.argv)
+    from .zh_tw import install_traditional_chinese
+    _zh_tw_translator = install_traditional_chinese(app)
     _apply_application_identity(app)
     set_quit_on_last_window_closed = getattr(
         app, "setQuitOnLastWindowClosed", None

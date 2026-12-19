@@ -39,7 +39,7 @@ QtObject {
     property color errorColor: darkMode ? "#ff6764" : "#c42b1c"
     property color errorBackground: darkMode ? "#422421" : "#fdeceb"
 
-    property string fontFamily: "Microsoft YaHei UI"
+    property string fontFamily: "Microsoft JhengHei UI"
     property string fontFamilyMono: "Consolas"
     property real fontSizeTiny: 9.5
     property real fontSizeMapGesture: 9.5

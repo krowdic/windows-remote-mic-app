@@ -620,7 +620,7 @@ Item {
         delegate: ItemDelegate {
             id: optionDelegate
             readonly property string groupTitle:
-                SettingsController.actionOptionGroupTitle(String(modelData))
+                qsTr(SettingsController.actionOptionGroupTitle(String(modelData)))
             readonly property int groupHeaderHeight: editorCombo.groupHeaderHeightAt(index)
             readonly property bool startsGroup: groupHeaderHeight > 0
             objectName: editorCombo.objectName + "_option_" + index
@@ -632,7 +632,7 @@ Item {
             rightPadding: 7
             highlighted: editorCombo.highlightedIndex === index
             contentItem: Label {
-                text: SettingsController.formatActionText(String(modelData))
+                text: qsTr(SettingsController.formatActionText(String(modelData)))
                 color: tokens.textPrimary
                 font.family: tokens.fontFamily
                 font.pixelSize: tokens.fontSizeControl
@@ -773,6 +773,7 @@ Item {
                 id: contentField
                 objectName: presetEditor.objectName + "Field"
                 textFormat: TextEdit.PlainText
+                inputMethodHints: Qt.ImhNone
                 wrapMode: TextEdit.Wrap
                 selectByMouse: true
                 padding: presetEditor.tokens.spacingSmall

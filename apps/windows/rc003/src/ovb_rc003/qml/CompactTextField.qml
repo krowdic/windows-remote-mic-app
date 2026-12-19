@@ -12,6 +12,8 @@ TextField {
     topPadding: 0
     bottomPadding: 0
     verticalAlignment: TextInput.AlignVCenter
+    inputMethodHints: Qt.ImhNone
+    selectByMouse: true
     color: tokens.textPrimary
     placeholderTextColor: tokens.disabledText
     selectionColor: tokens.accent
